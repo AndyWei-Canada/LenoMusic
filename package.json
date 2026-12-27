@@ -1,0 +1,31 @@
+{
+  "name": "lenomusic",
+  "version": "1.0.0",
+  "description": "A polished desktop music discovery and download client",
+  "main": "src/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "electron": "^37.2.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.lenomusic.app",
+    "productName": "LenoMusic",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "target": [
+        "AppImage"
+      ]
+    }
+  },
+  "allowScripts": {
+    "electron@37.10.3": true
+  }
+}
